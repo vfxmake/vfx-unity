@@ -2,7 +2,7 @@
 
 VFX playback components, Built-in and Universal Render Pipeline shaders, and material inspectors for Unity 2022.3. The package was tested with Unity 2022.3.62f1c1 and URP 14.0.12.
 
-## Install
+## Install with Package Manager
 
 Add this entry to the `dependencies` object in your Unity project's `Packages/manifest.json`:
 
@@ -13,6 +13,14 @@ Add this entry to the `dependencies` object in your Unity project's `Packages/ma
 You can also use **Window → Package Manager → Add package from git URL** with the same URL. Unity resolves the package's registry dependencies automatically. Choose shaders for the render pipeline your project uses.
 
 If your project already has copies of these scripts and shaders under `Assets`, move those copies out of the project before installing. Keep copies of their `.meta` files with them. The package preserves asset GUIDs so existing Prefabs and materials can resolve the packaged assets.
+
+## Import a Unity asset package
+
+Download `vfx-unity-<tag>.unitypackage` from [Releases](https://github.com/vfxmake/vfx-unity/releases). In Unity, choose **Assets → Import Package → Custom Package** and select the file. Unity places the files in `Assets/LordGame/VFX/Shaders` and `Assets/LordGame/VFX/Scripts`.
+
+Install Universal RP 14.0.12 and Newtonsoft Json 3.2.2 through Unity's Package Manager if the project lacks compatible versions. The asset package and the Git package share GUIDs, so choose one installation method per project.
+
+Publishing a release from a tag that includes the workflow automatically builds the asset package from that tag and attaches it to the release.
 
 ## Contents
 
