@@ -1,6 +1,6 @@
 {
   "name": "com.vfxmake.vfx-unity",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "displayName": "VFX Unity",
   "description": "VFX playback components and shaders for Unity.",
   "unity": "2022.3",

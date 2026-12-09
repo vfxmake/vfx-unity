@@ -7,7 +7,7 @@ VFX playback components, Built-in and Universal Render Pipeline shaders, and mat
 Add this entry to the `dependencies` object in your Unity project's `Packages/manifest.json`:
 
 ```json
-"com.vfxmake.vfx-unity": "https://github.com/vfxmake/vfx-unity.git#v0.1.0"
+"com.vfxmake.vfx-unity": "https://github.com/vfxmake/vfx-unity.git#v0.1.1"
 ```
 
 You can also use **Window → Package Manager → Add package from git URL** with the same URL. Unity resolves the package's registry dependencies automatically. Choose shaders for the render pipeline your project uses.
