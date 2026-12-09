@@ -1,0 +1,4 @@
+# Keep the synchronized Unity asset bytes stable on every platform.
+Shaders/** -text
+Scripts/** -text
+*.meta -text

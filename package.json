@@ -1,0 +1,19 @@
+{
+  "name": "com.vfxmake.vfx-unity",
+  "version": "0.1.0",
+  "displayName": "VFX Unity",
+  "description": "VFX playback components and shaders for Unity.",
+  "unity": "2022.3",
+  "author": {
+    "name": "vfxmake",
+    "url": "https://github.com/vfxmake"
+  },
+  "dependencies": {
+    "com.unity.modules.audio": "1.0.0",
+    "com.unity.modules.particlesystem": "1.0.0",
+    "com.unity.modules.physics": "1.0.0",
+    "com.unity.nuget.newtonsoft-json": "3.2.2",
+    "com.unity.render-pipelines.universal": "14.0.12"
+  },
+  "license": "PolyForm-Shield-1.0.0"
+}

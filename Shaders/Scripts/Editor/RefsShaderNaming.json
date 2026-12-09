@@ -1,0 +1,752 @@
+{
+  "shaders": [
+    {
+      "path": "Assets/Res/VFX/RefsShaders/Builtin/Mobile-Particle-Add.shader",
+      "properties": {},
+      "keywords": {},
+      "name": "Lordgame/VFX/Builtin/MobileParticleAdditive",
+      "guid": "80a2fac150e14264991d072851f71161"
+    },
+    {
+      "path": "Assets/Res/VFX/RefsShaders/Builtin/Mobile-Particle-Alpha.shader",
+      "properties": {},
+      "keywords": {},
+      "name": "Lordgame/VFX/Builtin/MobileParticleAlphaBlended",
+      "guid": "1571f27e5682a4a40b3aa8d6da685731"
+    },
+    {
+      "path": "Assets/Res/VFX/RefsShaders/Builtin/Particle Add.shader",
+      "properties": {},
+      "keywords": {},
+      "name": "Lordgame/VFX/Builtin/ParticleAdditive",
+      "guid": "4efca26346d8bce4b9c3645ed9de7548"
+    },
+    {
+      "path": "Assets/Res/VFX/RefsShaders/Builtin/Particle AddSmooth.shader",
+      "properties": {},
+      "keywords": {},
+      "name": "Lordgame/VFX/Builtin/ParticleAdditiveSoft",
+      "guid": "88f4b1da46b07a04fb10e4999fb76f26"
+    },
+    {
+      "path": "Assets/Res/VFX/RefsShaders/Builtin/Particle Alpha Blend.shader",
+      "properties": {},
+      "keywords": {},
+      "name": "Lordgame/VFX/Builtin/ParticleAlphaBlended",
+      "guid": "569695f718a5aff42a6c5096ab62025a"
+    },
+    {
+      "path": "Assets/Res/VFX/RefsShaders/Builtin/Particle Multiply.shader",
+      "properties": {},
+      "keywords": {},
+      "name": "Lordgame/VFX/Builtin/ParticleMultiply",
+      "guid": "1edb5e75b159448685aa69af8d8ccfac"
+    },
+    {
+      "path": "Assets/Res/VFX/RefsShaders/Builtin/Particle MultiplyDouble.shader",
+      "properties": {},
+      "keywords": {},
+      "name": "Lordgame/VFX/Builtin/ParticleMultiplyDouble",
+      "guid": "c04b10be7c554a1ab43cf479e6da8ed4"
+    },
+    {
+      "path": "Assets/Res/VFX/RefsShaders/Builtin/Particle Premultiply Blend.shader",
+      "properties": {},
+      "keywords": {},
+      "name": "Lordgame/VFX/Builtin/ParticleAlphaPremultiply",
+      "guid": "a29c6d2eee7ecf24bab179922745c2b9"
+    },
+    {
+      "path": "Assets/Res/VFX/RefsShaders/Builtin/Particle Standard Unlit.shader",
+      "properties": {},
+      "keywords": {},
+      "name": "Lordgame/VFX/Builtin/ParticleStandardUnlit",
+      "guid": "079231ba8c26450b87053851eabf113f"
+    },
+    {
+      "path": "Assets/Res/VFX/RefsShaders/Builtin/Sprites-Default.shader",
+      "properties": {},
+      "keywords": {},
+      "name": "Lordgame/VFX/Builtin/SpriteDefault",
+      "guid": "5b4c60d7fcfcea84a97fbd50ce195868"
+    },
+    {
+      "path": "Assets/Res/VFX/RefsShaders/Builtin/Sprites-Mask.shader",
+      "properties": {},
+      "keywords": {},
+      "name": "Lordgame/VFX/Builtin/SpriteMask",
+      "guid": "8b0e54d5cc304a940b6adb61e27445ff"
+    },
+    {
+      "path": "Assets/Res/VFX/RefsShaders/Builtin/Standard.shader",
+      "properties": {},
+      "keywords": {},
+      "name": "Lordgame/VFX/Builtin/Standard",
+      "guid": "bb4dfab1110fc2746841a167e9366810"
+    },
+    {
+      "path": "Assets/Res/VFX/RefsShaders/Builtin/UI-Default.shader",
+      "properties": {},
+      "keywords": {},
+      "name": "Lordgame/VFX/Builtin/UIDefault",
+      "guid": "4c2ece1b6990cba4ba5a66e108adcbf6"
+    },
+    {
+      "path": "Assets/Res/VFX/RefsShaders/PostEffect/BlackWhiteFlash.shader",
+      "properties": {
+        "_RenderTex": "_FrameMap",
+        "_0": "_FlashThreshold",
+        "_1": "_FlashTransition",
+        "_ShineBG_Lerp": "_ShineBackgroundBlend",
+        "_Shine_Tex": "_ShineMap",
+        "_Shine_Center": "_ShineCenter",
+        "_Shine_UV_Pow": "_ShineUVPower"
+      },
+      "keywords": {
+        "_VIGNETTE_SCENE_COLOR": "VFX_KW_POST_SCENE_COLOR"
+      },
+      "name": "Lordgame/PostEffect/BlackWhiteFlash",
+      "guid": "a58e184303a1ec040ad80988465de8c9"
+    },
+    {
+      "path": "Assets/Res/VFX/RefsShaders/PostEffect/Blood.shader",
+      "properties": {
+        "_BloodTexture": "_BloodMap",
+        "_FakeReflectionsTexture": "_FakeReflectionsMap",
+        "_NoiseTexture": "_NoiseMap",
+        "_Cull1": "_Cull",
+        "_Src1": "_SrcBlend",
+        "_Dst1": "_DstBlend",
+        "_ZWrite1": "_ZWrite",
+        "_ZTest1": "_ZTest"
+      },
+      "keywords": {},
+      "name": "Lordgame/PostEffect/Vignette/Blood",
+      "guid": "03f94b067ae0da04c8cfc7be2743c059"
+    },
+    {
+      "path": "Assets/Res/VFX/RefsShaders/PostEffect/Burning.shader",
+      "properties": {
+        "_LUT": "_LUTMap",
+        "_LUTPan": "_LUTUVPanSpeed",
+        "_FireTexture": "_FireMap",
+        "_Cull1": "_Cull",
+        "_Src1": "_SrcBlend",
+        "_Dst1": "_DstBlend",
+        "_ZWrite1": "_ZWrite",
+        "_ZTest1": "_ZTest"
+      },
+      "keywords": {},
+      "name": "Lordgame/PostEffect/Vignette/Burning",
+      "guid": "f4b713fc290759448baf45f63071fb74"
+    },
+    {
+      "path": "Assets/Res/VFX/RefsShaders/PostEffect/CameraShake.shader",
+      "properties": {
+        "_RenderTex": "_FrameMap",
+        "_a": "_ShakeUFrequency",
+        "_V_": "_ShakeVFrequency",
+        "_c": "_ShakeUAmplitude",
+        "_d": "_ShakeVAmplitude"
+      },
+      "keywords": {
+        "_VIGNETTE_SCENE_COLOR": "VFX_KW_POST_SCENE_COLOR"
+      },
+      "name": "Lordgame/PostEffect/CameraShake",
+      "guid": "4c50ca661f3379b4aa8915acd30e952c"
+    },
+    {
+      "path": "Assets/Res/VFX/RefsShaders/PostEffect/Charm.shader",
+      "properties": {
+        "_LUT": "_LUTMap",
+        "_LUTPan": "_LUTUVPanSpeed",
+        "_VignetteON": "_UseVignette",
+        "_SmokeTexture": "_SmokeMap",
+        "_Cull1": "_Cull",
+        "_Src1": "_SrcBlend",
+        "_Dst1": "_DstBlend",
+        "_ZWrite1": "_ZWrite",
+        "_ZTest1": "_ZTest"
+      },
+      "keywords": {},
+      "name": "Lordgame/PostEffect/Vignette/Charm",
+      "guid": "23e1f5067f6c2ab4c99993b182118481"
+    },
+    {
+      "path": "Assets/Res/VFX/RefsShaders/PostEffect/ChromaticAberration.shader",
+      "properties": {
+        "_RenderTex": "_FrameMap",
+        "_a": "_AberrationCenter",
+        "_b": "_AberrationIntensity"
+      },
+      "keywords": {
+        "_VIGNETTE_SCENE_COLOR": "VFX_KW_POST_SCENE_COLOR"
+      },
+      "name": "Lordgame/PostEffect/ChromaticAberration",
+      "guid": "2c91064ae90bf4a45843441c25b05a75"
+    },
+    {
+      "path": "Assets/Res/VFX/RefsShaders/PostEffect/Drunk.shader",
+      "properties": {
+        "_NoiseTexture": "_NoiseMap",
+        "_NormalTexture": "_NormalMap",
+        "_Cull1": "_Cull",
+        "_Src1": "_SrcBlend",
+        "_Dst1": "_DstBlend",
+        "_ZWrite1": "_ZWrite",
+        "_ZTest1": "_ZTest"
+      },
+      "keywords": {},
+      "name": "Lordgame/PostEffect/Vignette/Drunk",
+      "guid": "c97bda9911c63b746830a9f302de73fd"
+    },
+    {
+      "path": "Assets/Res/VFX/RefsShaders/PostEffect/EdgeArrows.shader",
+      "properties": {
+        "_Texture": "_MainTex",
+        "_Cull1": "_Cull",
+        "_Src1": "_SrcBlend",
+        "_Dst1": "_DstBlend",
+        "_ZWrite1": "_ZWrite",
+        "_ZTest1": "_ZTest"
+      },
+      "keywords": {},
+      "name": "Lordgame/PostEffect/Vignette/EdgeArrows",
+      "guid": "06d3e38e76cafd24b8330043cc3eecf1"
+    },
+    {
+      "path": "Assets/Res/VFX/RefsShaders/PostEffect/Fear.shader",
+      "properties": {
+        "_LUT": "_LUTMap",
+        "_LUTPan": "_LUTUVPanSpeed",
+        "_NoiseTexture": "_NoiseMap",
+        "_DistortionTexture": "_DistortionMap",
+        "_Cull1": "_Cull",
+        "_Src1": "_SrcBlend",
+        "_Dst1": "_DstBlend",
+        "_ZWrite1": "_ZWrite",
+        "_ZTest1": "_ZTest"
+      },
+      "keywords": {},
+      "name": "Lordgame/PostEffect/Vignette/Fear",
+      "guid": "b367fc9049d409646bedfb66cec7915e"
+    },
+    {
+      "path": "Assets/Res/VFX/RefsShaders/PostEffect/Frost.shader",
+      "properties": {
+        "_LUT": "_LUTMap",
+        "_LUTPan": "_LUTUVPanSpeed",
+        "_NoiseTexture": "_NoiseMap",
+        "_VignetteON": "_UseVignette",
+        "_SmokeTexture": "_SmokeMap",
+        "_Cull1": "_Cull",
+        "_Src1": "_SrcBlend",
+        "_Dst1": "_DstBlend",
+        "_ZWrite1": "_ZWrite",
+        "_ZTest1": "_ZTest"
+      },
+      "keywords": {},
+      "name": "Lordgame/PostEffect/Vignette/Frost",
+      "guid": "5f45273a784ce784aaf3b8debca0eb05"
+    },
+    {
+      "path": "Assets/Res/VFX/RefsShaders/PostEffect/Glitch.shader",
+      "properties": {
+        "_GlitchTexture": "_GlitchMap",
+        "_ChromaticAberationFrequency": "_ChromaticAberrationFrequency",
+        "_ChromaticAberationMinimum": "_ChromaticAberrationMinimum",
+        "_ChromaticAberation": "_ChromaticAberration",
+        "_Cull1": "_Cull",
+        "_Src1": "_SrcBlend",
+        "_Dst1": "_DstBlend",
+        "_ZWrite1": "_ZWrite",
+        "_ZTest1": "_ZTest"
+      },
+      "keywords": {},
+      "name": "Lordgame/PostEffect/Vignette/Glitch",
+      "guid": "6319d2d5937a4214ba5e5683f4b93781"
+    },
+    {
+      "path": "Assets/Res/VFX/RefsShaders/PostEffect/Heal.shader",
+      "properties": {
+        "_LUT": "_LUTMap",
+        "_LUTPan": "_LUTUVPanSpeed",
+        "_VignetteON": "_UseVignette",
+        "_SmokeTexture": "_SmokeMap",
+        "_Cull1": "_Cull",
+        "_Src1": "_SrcBlend",
+        "_Dst1": "_DstBlend",
+        "_ZWrite1": "_ZWrite",
+        "_ZTest1": "_ZTest"
+      },
+      "keywords": {},
+      "name": "Lordgame/PostEffect/Vignette/Heal",
+      "guid": "663547beeafcab146895cb5e26a9081c"
+    },
+    {
+      "path": "Assets/Res/VFX/RefsShaders/PostEffect/Hurt.shader",
+      "properties": {
+        "_BloodTexture": "_BloodMap",
+        "_VeinsTexture": "_VeinsMap",
+        "_LUT": "_LUTMap",
+        "_Cull1": "_Cull",
+        "_Src1": "_SrcBlend",
+        "_Dst1": "_DstBlend",
+        "_ZWrite1": "_ZWrite",
+        "_ZTest1": "_ZTest"
+      },
+      "keywords": {},
+      "name": "Lordgame/PostEffect/Vignette/Hurt",
+      "guid": "77c92529e5a6e9649b375ef499cf287b"
+    },
+    {
+      "path": "Assets/Res/VFX/RefsShaders/PostEffect/Mud.shader",
+      "properties": {
+        "_MudTexture": "_MudMap",
+        "_FakeReflectionsTexture": "_FakeReflectionsMap",
+        "_NoiseTexture": "_NoiseMap",
+        "_Cull1": "_Cull",
+        "_Src1": "_SrcBlend",
+        "_Dst1": "_DstBlend",
+        "_ZWrite1": "_ZWrite",
+        "_ZTest1": "_ZTest"
+      },
+      "keywords": {},
+      "name": "Lordgame/PostEffect/Vignette/Mud",
+      "guid": "69a15c956dee6be498ca325255c890e0"
+    },
+    {
+      "path": "Assets/Res/VFX/RefsShaders/PostEffect/ParticleAdvanced.shader",
+      "properties": {
+        "_MainTexture": "_MainTex",
+        "_Tint": "_Color",
+        "_MainTexture1": "_DistortionMap",
+        "_CutoutTexture": "_CutoutMap",
+        "_Cull1": "_Cull",
+        "_Src1": "_SrcBlend",
+        "_Dst1": "_DstBlend",
+        "_ZWrite1": "_ZWrite",
+        "_ZTest1": "_ZTest"
+      },
+      "keywords": {},
+      "name": "Lordgame/PostEffect/Particle/Advanced",
+      "guid": "c16f022e74948b74ab92f61cb82af3de"
+    },
+    {
+      "path": "Assets/Res/VFX/RefsShaders/PostEffect/ParticleSymbol.shader",
+      "properties": {
+        "_Texture": "_MainTex",
+        "_LUT": "_LUTMap",
+        "_LUTPan": "_LUTUVPanSpeed",
+        "_Src": "_SrcBlend",
+        "_Dst": "_DstBlend"
+      },
+      "keywords": {},
+      "name": "Lordgame/PostEffect/Particle/Symbol",
+      "guid": "f273f652ee32c6346828d987ae18b6a0"
+    },
+    {
+      "path": "Assets/Res/VFX/RefsShaders/PostEffect/Poison.shader",
+      "properties": {
+        "_LUT": "_LUTMap",
+        "_LUTPan": "_LUTUVPanSpeed",
+        "_NoiseTexture": "_NoiseMap",
+        "_DistortionTexture": "_DistortionMap",
+        "_Cull1": "_Cull",
+        "_Src1": "_SrcBlend",
+        "_Dst1": "_DstBlend",
+        "_ZWrite1": "_ZWrite",
+        "_ZTest1": "_ZTest"
+      },
+      "keywords": {},
+      "name": "Lordgame/PostEffect/Vignette/Poison",
+      "guid": "d25fe5b050dc9b644a95de5ff25b0f00"
+    },
+    {
+      "path": "Assets/Res/VFX/RefsShaders/PostEffect/Poo.shader",
+      "properties": {
+        "_FakeReflectionsTexture": "_FakeReflectionsMap",
+        "_LUT": "_LUTMap",
+        "_LUTPan": "_LUTUVPanSpeed",
+        "_NoiseTexture": "_NoiseMap",
+        "_EroSoftness": "_ErosionSoftness",
+        "_DropsTexture": "_DropsMap",
+        "_GrungeTexture": "_GrungeMap",
+        "_Cull1": "_Cull",
+        "_Src1": "_SrcBlend",
+        "_Dst1": "_DstBlend",
+        "_ZWrite1": "_ZWrite",
+        "_ZTest1": "_ZTest"
+      },
+      "keywords": {},
+      "name": "Lordgame/PostEffect/Vignette/Poo",
+      "guid": "1c6b662d62ec047449db69b4a5d91483"
+    },
+    {
+      "path": "Assets/Res/VFX/RefsShaders/PostEffect/RadialBlur.shader",
+      "properties": {
+        "_RenderTex": "_FrameMap",
+        "_a": "_BlurCenter",
+        "_b": "_BlurIntensity"
+      },
+      "keywords": {
+        "_VIGNETTE_SCENE_COLOR": "VFX_KW_POST_SCENE_COLOR"
+      },
+      "name": "Lordgame/PostEffect/RadialBlur",
+      "guid": "5e179cf539120054ea72b28e55fc864d"
+    },
+    {
+      "path": "Assets/Res/VFX/RefsShaders/PostEffect/SciFiShield.shader",
+      "properties": {
+        "_LUT": "_LUTMap",
+        "_LUTPan": "_LUTUVPanSpeed",
+        "_ShieldTexture": "_ShieldMap",
+        "_NoiseTexture": "_NoiseMap",
+        "_Cull1": "_Cull",
+        "_Src1": "_SrcBlend",
+        "_Dst1": "_DstBlend",
+        "_ZWrite1": "_ZWrite",
+        "_ZTest1": "_ZTest"
+      },
+      "keywords": {},
+      "name": "Lordgame/PostEffect/Vignette/SciFiShield",
+      "guid": "2f9760f0124c78543be51d817b239834"
+    },
+    {
+      "path": "Assets/Res/VFX/RefsShaders/PostEffect/SpeedLines.shader",
+      "properties": {
+        "_LinesTexture": "_LinesMap",
+        "_DistortionTexture": "_DistortionMap",
+        "_Cull1": "_Cull",
+        "_Src1": "_SrcBlend",
+        "_Dst1": "_DstBlend",
+        "_ZWrite1": "_ZWrite",
+        "_ZTest1": "_ZTest",
+        "_Vector4": "_PrimaryLinesUVOffset"
+      },
+      "keywords": {},
+      "name": "Lordgame/PostEffect/Vignette/SpeedLines",
+      "guid": "bfa87dc0b805835469a699347b0a3806"
+    },
+    {
+      "path": "Assets/Res/VFX/RefsShaders/PostEffect/Vomit.shader",
+      "properties": {
+        "_EroSoftness": "_ErosionSoftness",
+        "_FakeReflectionsTexture": "_FakeReflectionsMap",
+        "_LUT": "_LUTMap",
+        "_LUTPan": "_LUTUVPanSpeed",
+        "_PukeTexture": "_PukeMap",
+        "_DistortionTexture": "_DistortionMap",
+        "_Cull1": "_Cull",
+        "_Src1": "_SrcBlend",
+        "_Dst1": "_DstBlend",
+        "_ZWrite1": "_ZWrite",
+        "_ZTest1": "_ZTest",
+        "_Em": "_EmissionIntensity"
+      },
+      "keywords": {},
+      "name": "Lordgame/PostEffect/Vignette/Vomit",
+      "guid": "28282b918c99b6f4b97b67c22711e5e8"
+    },
+    {
+      "path": "Assets/Res/VFX/RefsShaders/PostEffect/WaterDrops.shader",
+      "properties": {
+        "_DripsTexture": "_DripsMap",
+        "_DripsMaskTexture": "_DripsMaskMap",
+        "_DripsSepparation": "_DripsSeparation",
+        "_DropsTexture": "_DropsMap",
+        "_Cull1": "_Cull",
+        "_Src1": "_SrcBlend",
+        "_Dst1": "_DstBlend",
+        "_ZWrite1": "_ZWrite",
+        "_ZTest1": "_ZTest"
+      },
+      "keywords": {},
+      "name": "Lordgame/PostEffect/Vignette/WaterDrops",
+      "guid": "a01f77a72c41919459a5bdcd9a5e5ab0"
+    },
+    {
+      "path": "Assets/Res/VFX/RefsShaders/VFX/MeshDecal.shader",
+      "properties": {
+        "_PulseEnabled": "_UsePulse"
+      },
+      "keywords": {
+        "_DECALFX_AREADECALMASK": "VFX_KW_DECAL_PATTERN_AREA_MASK",
+        "_DECALFX_ASTRALDECAL": "VFX_KW_DECAL_PATTERN_ASTRAL",
+        "_DECALFX_EARTHQUAKEDECAL": "VFX_KW_DECAL_PATTERN_EARTHQUAKE",
+        "_DECALFX_LIQUIDDECAL": "VFX_KW_DECAL_PATTERN_LIQUID",
+        "_DECALFX_NORMAL": "VFX_KW_DECAL_NORMAL_MAP",
+        "_DECALFX_PBRTEXTURE_DECALCONJURATION": "VFX_KW_DECAL_PATTERN_PBR_CONJURATION",
+        "_DECALFX_POISONDECAL": "VFX_KW_DECAL_PATTERN_POISON",
+        "_DECALFX_POLARDECAL": "VFX_KW_DECAL_PATTERN_POLAR",
+        "_DECALFX_REVEAL": "VFX_KW_DECAL_REVEAL",
+        "_DECALFX_SWIRLDECAL": "VFX_KW_DECAL_PATTERN_SWIRL"
+      },
+      "name": "Lordgame/VFX/MeshDecal",
+      "guid": "d6bc81a3baa4d2545b894e6039d797ff"
+    },
+    {
+      "path": "Assets/Res/VFX/RefsShaders/VFX/PBR.shader",
+      "properties": {
+        "_Self_Ilumination_Intensity": "_SelfIlluminationIntensity",
+        "_OcclusionRoughtMetal": "_OcclusionRoughnessMetallicMap"
+      },
+      "keywords": {},
+      "name": "Lordgame/VFX/PBR",
+      "guid": "c8139e5f89f963d4a92475fc7b4d9596"
+    },
+    {
+      "path": "Assets/Res/VFX/RefsShaders/VFX/PBRAnimated.shader",
+      "properties": {
+        "_Base_Map_Panning": "_BaseColorUVPanSpeed",
+        "_Use_Base_as_Normal": "_UseBaseColorAsNormal",
+        "_Base_Normal_Strength": "_BaseNormalStrength",
+        "_Self_Ilumination_Intensity": "_SelfIlluminationIntensity",
+        "_Emission_Panning": "_EmissionUVPanSpeed",
+        "_Normal_Panning": "_NormalUVPanSpeed",
+        "_OcclusionRoughtMetal": "_OcclusionRoughnessMetallicMap",
+        "_PBR_Mask_Panning": "_PBRMaskUVPanSpeed",
+        "_Detail_Map": "_DetailMap",
+        "_Detail_Map_Panning": "_DetailUVPanSpeed",
+        "_Dissolve_Map": "_DissolveMap",
+        "_Detail_Dissolve_Channel": "_DetailDissolveChannel",
+        "_Dissolve_Fade_Range": "_DissolveFadeRange",
+        "_Detail_Vertex_Offset_Channel": "_DetailVertexOffsetChannel",
+        "_DISABLEEROSION": "_UseLegacyErosionBypass",
+        "_ISPARTICLE": "_UseParticleInputs",
+        "_Dissolve_Amount": "_DissolveAmount",
+        "_FRESNEL": "_UseFresnel",
+        "_Fresnel_Power": "_FresnelPower",
+        "_Fresnel_Intensity": "_FresnelIntensity",
+        "_Fresnel_Color": "_FresnelColor",
+        "_Invert_Fresnel": "_InvertFresnel",
+        "_Tint_Fresnel": "_TintFresnel",
+        "_Detail_Distortion_Channel": "_DetailDistortionChannel",
+        "_Distortion_Base_Intensity": "_DistortionBaseIntensity",
+        "_Distortion_Normal_Intensity": "_DistortionNormalIntensity",
+        "_Distortion_Dissolve_Intensity": "_DistortionDissolveIntensity",
+        "_USEUVOFFSET": "_UseCustomMainUVOffset"
+      },
+      "keywords": {
+        "_DISABLEEROSION": "VFX_KW_EROSION_OFF",
+        "_FRESNEL": "VFX_KW_FRESNEL",
+        "_ISPARTICLE": "VFX_KW_PARTICLE_INPUTS",
+        "_NOISETINTSECOND": "VFX_KW_SECOND_NOISE_TINT",
+        "_USEUVOFFSET": "VFX_KW_CUSTOM_MAIN_UV_OFFSET"
+      },
+      "name": "Lordgame/VFX/PBRAnimated",
+      "guid": "56a30a0959a94685841f2e880b170981",
+      "archives": {
+        "_DetailDistortionChannel": "_LegacyNamingV0DetailDistortionChannel",
+        "_DetailMap": "_LegacyNamingV0DetailMap",
+        "_DetailVertexOffsetChannel": "_LegacyNamingV0DetailVertexOffsetChannel",
+        "_FresnelColor": "_LegacyNamingV0FresnelColor",
+        "_FresnelPower": "_LegacyNamingV0FresnelPower",
+        "_UseFresnel": "_LegacyNamingV0UseFresnel"
+      }
+    },
+    {
+      "path": "Assets/Res/VFX/RefsShaders/VFX/PBRGemstone.shader",
+      "properties": {
+        "_Self_Ilumination_Intensity": "_SelfIlluminationIntensity",
+        "_OcclusionRoughtMetal": "_OcclusionRoughnessMetallicMap",
+        "_Detail_Mask": "_DetailMask",
+        "_ColorBotomOffset": "_ColorBottomOffset",
+        "_GlitterRotatorSpeed": "_GlitterUVRotateSpeed"
+      },
+      "keywords": {},
+      "name": "Lordgame/VFX/PBRGemstone",
+      "guid": "ddd7523154f5ca345a15aa492f4719e7"
+    },
+    {
+      "path": "Assets/Res/VFX/RefsShaders/VFX/ScreenDistortion.shader",
+      "properties": {
+        "_Distortion_Texture": "_DistortionMap",
+        "_Unpack_Normals": "_UseDistortionNormalMap",
+        "_Distortion_Strength": "_DistortionIntensity",
+        "_Alpha_Texture": "_AlphaMaskMap",
+        "_Alpha_Channel_Picker": "_AlphaMaskChannel",
+        "_Polar_Coordinates": "_UsePolarCoordinates",
+        "_Distortion_Panning": "_DistortionUVPanSpeed",
+        "_Alpha_Panning": "_AlphaMaskUVPanSpeed",
+        "_USE_SOFT_ALPHA": "_UseSoftParticles",
+        "_SoftFadeFactor": "_SoftParticlesFadeDistance"
+      },
+      "keywords": {
+        "_USE_SOFT_ALPHA": "VFX_KW_SOFT_PARTICLES"
+      },
+      "name": "Lordgame/VFX/ScreenDistortion",
+      "guid": "a37ef56fa9353d447a3b0004907b939a",
+      "archives": {
+        "_DistortionIntensity": "_LegacyNamingV0DistortionIntensity"
+      }
+    },
+    {
+      "path": "Assets/Res/VFX/RefsShaders/VFX/SurfaceOverlay.shader",
+      "properties": {
+        "_USE_MATCAP": "_UseMatcap",
+        "_GRADIENT_AXIS": "_GradientAxis",
+        "_Gradient_Scale": "_GradientScale",
+        "_Gradient_Offset": "_GradientOffset",
+        "_DetailNoise": "_DetailNoiseMap",
+        "_UV_DIRECTION": "_UVAxis",
+        "_Detail_Tiling": "_DetailUVTiling",
+        "_DetailNoisePanning": "_DetailNoiseUVPanSpeed",
+        "_Detail_Noise_Color": "_DetailNoiseColor",
+        "_FRESNEL": "_UseFresnel",
+        "_Invert_Fresnel": "_InvertFresnel"
+      },
+      "keywords": {
+        "_FRESNEL": "VFX_KW_FRESNEL",
+        "_GRADIENT_AXIS_X": "VFX_KW_GRADIENT_AXIS_X",
+        "_GRADIENT_AXIS_Y": "VFX_KW_GRADIENT_AXIS_Y",
+        "_GRADIENT_AXIS_Z": "VFX_KW_GRADIENT_AXIS_Z",
+        "_USE_MATCAP": "VFX_KW_MATCAP",
+        "_UV_DIRECTION_X": "VFX_KW_UV_AXIS_X",
+        "_UV_DIRECTION_Y": "VFX_KW_UV_AXIS_Y",
+        "_UV_DIRECTION_Z": "VFX_KW_UV_AXIS_Z"
+      },
+      "name": "Lordgame/VFX/SurfaceOverlay",
+      "guid": "de32576d5e394be4c80d4c2eda5cd3ad"
+    },
+    {
+      "path": "Assets/Res/VFX/RefsShaders/VFX/Toon.shader",
+      "properties": {
+        "_OcclusionRoughtMetal": "_OcclusionRoughnessMetallicMap",
+        "_Global_Toon_Matcap_Intensity": "_ToonMatcapIntensity",
+        "_Global_Toon_Matcap": "_ToonMatcapMap",
+        "_Metallic_Matcap": "_MetallicMatcap",
+        "_Smoothness_Matcap": "_SmoothnessMatcap",
+        "_Metal_Color": "_MetalColor",
+        "_Rimlight_Size": "_RimLightSize",
+        "_Rimlight_Color": "_RimLightColor",
+        "_Rimlight_Power": "_RimLightPower",
+        "_ALPHA_BLENDED_RIMLIGHT": "_UseAlphaBlendedRimLight"
+      },
+      "keywords": {
+        "_ALPHA_BLENDED_RIMLIGHT": "VFX_KW_ALPHA_BLENDED_RIM_LIGHT"
+      },
+      "name": "Lordgame/VFX/Toon",
+      "guid": "77ae605bff2fbe24d994b5b9b013a3fb"
+    },
+    {
+      "path": "Assets/Res/VFX/RefsShaders/VFX/ToonSimple.shader",
+      "properties": {
+        "_Global_Toon_Matcap_Intensity": "_ToonMatcapIntensity",
+        "_Global_Toon_Matcap": "_ToonMatcapMap",
+        "_Rimlight_Size": "_RimLightSize",
+        "_Rimlight_Color": "_RimLightColor",
+        "_Rimlight_Power": "_RimLightPower"
+      },
+      "keywords": {},
+      "name": "Lordgame/VFX/ToonSimple",
+      "guid": "2ac80c301c0be9e43bf2938f5f9bef94",
+      "archives": {
+        "_RimLightColor": "_LegacyNamingV0RimLightColor"
+      }
+    },
+    {
+      "path": "Assets/Res/VFX/RefsShaders/VFX/ToonWiggle.shader",
+      "properties": {
+        "_OcclusionRoughtMetal": "_OcclusionRoughnessMetallicMap",
+        "_Global_Toon_Matcap_Intensity": "_ToonMatcapIntensity",
+        "_Global_Toon_Matcap": "_ToonMatcapMap",
+        "_Metallic_Matcap": "_MetallicMatcap",
+        "_Smoothness_Matcap": "_SmoothnessMatcap",
+        "_Metal_Color": "_MetalColor",
+        "_Rimlight_Size": "_RimLightSize",
+        "_Rimlight_Color": "_RimLightColor",
+        "_Rimlight_Power": "_RimLightPower",
+        "_ALPHA_BLENDED_RIMLIGHT": "_UseAlphaBlendedRimLight",
+        "_Wiggle_Frequency": "_WiggleFrequency",
+        "_Wiggle_Speed": "_WiggleSpeed",
+        "_Wiggle_Amplitude": "_WiggleAmplitude"
+      },
+      "keywords": {
+        "_ALPHA_BLENDED_RIMLIGHT": "VFX_KW_ALPHA_BLENDED_RIM_LIGHT"
+      },
+      "name": "Lordgame/VFX/ToonWiggle",
+      "guid": "74bd897dd7901af47a304e831167c9df"
+    },
+    {
+      "path": "Assets/Res/VFX/RefsShaders/VFX/UberCubemap.shader",
+      "properties": {
+        "_Cubemap_Rotation": "_CubemapRotation",
+        "_Rotation_Axis": "_RotationAxis",
+        "_USESOFTALPHA": "_UseSoftParticles",
+        "_SoftFadeFactor": "_SoftParticlesFadeDistance",
+        "_AlphaOverride": "_AlphaOverrideMap",
+        "_AlphaOverridePanning": "_AlphaOverrideUVPanSpeed",
+        "_Alpha_Clip_Threshold": "_AlphaClipThreshold",
+        "_DetailNoise": "_DetailNoiseMap",
+        "_DetailNoisePanning": "_DetailNoiseUVPanSpeed",
+        "_DetailDisolveChannel": "_DetailDissolveChannel",
+        "_Disolve_Fade_Range": "_DissolveFadeRange",
+        "_FRESNEL": "_UseFresnel"
+      },
+      "keywords": {
+        "_FRESNEL": "VFX_KW_FRESNEL",
+        "_USESOFTALPHA": "VFX_KW_SOFT_PARTICLES"
+      },
+      "name": "Lordgame/VFX/UberCubemap",
+      "guid": "49abee2c97eee5e46a85d3731b24a4bb"
+    },
+    {
+      "path": "Assets/Res/VFX/RefsShaders/VFX/UberMatcap.shader",
+      "properties": {
+        "_USESOFTALPHA": "_UseSoftParticles",
+        "_SoftFadeFactor": "_SoftParticlesFadeDistance",
+        "_USEALPHAOVERRIDE": "_UseAlphaOverrideMap",
+        "_AlphaOverride": "_AlphaOverrideMap",
+        "_AlphaOverridePanning": "_AlphaOverrideUVPanSpeed",
+        "_Alpha_Clip_Threshold": "_AlphaClipThreshold",
+        "_DetailNoise": "_DetailNoiseMap",
+        "_DetailNoisePanning": "_DetailNoiseUVPanSpeed",
+        "_DetailDisolveChannel": "_DetailDissolveChannel",
+        "_Disolve_Fade_Range": "_DissolveFadeRange",
+        "_FRESNEL": "_UseFresnel"
+      },
+      "keywords": {
+        "_FRESNEL": "VFX_KW_FRESNEL",
+        "_USEALPHAOVERRIDE": "VFX_KW_ALPHA_OVERRIDE",
+        "_USESOFTALPHA": "VFX_KW_SOFT_PARTICLES"
+      },
+      "name": "Lordgame/VFX/UberMatcap",
+      "guid": "82ffe8198f90082408b0b27c5d4762fb"
+    },
+    {
+      "path": "Assets/Res/VFX/RefsShaders/VFX/UberParallax.shader",
+      "properties": {
+        "_MainTexturePanning": "_MainUVPanSpeed",
+        "_USESOFTALPHA": "_UseSoftParticles",
+        "_SoftFadeFactor": "_SoftParticlesFadeDistance",
+        "_USEALPHAOVERRIDE": "_UseAlphaOverrideMap",
+        "_AlphaOverride": "_AlphaOverrideMap",
+        "_AlphaOverridePanning": "_AlphaOverrideUVPanSpeed",
+        "_Alpha_Clip_Threshold": "_AlphaClipThreshold",
+        "_DetailNoise": "_DetailNoiseMap",
+        "_DetailNoisePanning": "_DetailNoiseUVPanSpeed",
+        "_DetailDisolveChannel": "_DetailDissolveChannel",
+        "_Disolve_Fade_Range": "_DissolveFadeRange",
+        "_USERAMP": "_UseLegacyColorRamp",
+        "_WhiteColor": "_RampHighColor",
+        "_MiddlePointPos": "_RampHighPoint",
+        "_MidColor": "_RampMidColor",
+        "_MiddlePointPos1": "_RampLowPoint",
+        "_LastColor": "_RampLowColor",
+        "_USEUVOFFSET": "_UseCustomMainUVOffset",
+        "_DISABLEEROSION": "_UseLegacyErosionBypass",
+        "_Rotation_Speed": "_RotationSpeed"
+      },
+      "keywords": {
+        "_DISABLEEROSION": "VFX_KW_EROSION_OFF",
+        "_USEALPHAOVERRIDE": "VFX_KW_ALPHA_OVERRIDE",
+        "_USERAMP": "VFX_KW_LEGACY_COLOR_RAMP",
+        "_USESOFTALPHA": "VFX_KW_SOFT_PARTICLES",
+        "_USEUVOFFSET": "VFX_KW_CUSTOM_MAIN_UV_OFFSET"
+      },
+      "name": "Lordgame/VFX/UberParallax",
+      "guid": "6954d0ac186b7f941b6172f064b78f1a"
+    }
+  ]
+}

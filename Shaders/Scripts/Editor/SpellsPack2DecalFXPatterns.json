@@ -1,0 +1,1029 @@
+[
+  {
+    "index": 1,
+    "kind": "AreaDecalMask",
+    "shader": "lordgame/pack06/AreaDecalMask",
+    "keyword": "VFX_KW_DECAL_PATTERN_AREA_MASK",
+    "properties": [
+      {
+        "source": "_Color_A",
+        "target": "_ColorA",
+        "type": "Color",
+        "linearize": true
+      },
+      {
+        "source": "_Color_B",
+        "target": "_ColorB",
+        "type": "Color",
+        "linearize": true
+      },
+      {
+        "source": "_Emission",
+        "target": "_EmissionColor",
+        "type": "Color",
+        "linearize": false
+      },
+      {
+        "source": "_Color_Mix_Range",
+        "target": "_ColorRange",
+        "type": "Float",
+        "linearize": false
+      },
+      {
+        "source": "_Noise_Length_Scale",
+        "target": "_NoiseLengthScale",
+        "type": "Float",
+        "linearize": false
+      },
+      {
+        "source": "_Noises_Remap",
+        "target": "_NoiseRemap",
+        "type": "Vector",
+        "linearize": false
+      },
+      {
+        "source": "_Noise_Speed",
+        "target": "_NoiseSpeed",
+        "type": "Vector",
+        "linearize": false
+      },
+      {
+        "source": "_Noise_Radial_Scale",
+        "target": "_NoiseRadialScale",
+        "type": "Float",
+        "linearize": false
+      },
+      {
+        "source": "_Alpha",
+        "target": "_Alpha",
+        "type": "Float",
+        "linearize": false
+      },
+      {
+        "source": "_Mask_Center",
+        "target": "_MaskCenter",
+        "type": "Vector",
+        "linearize": false
+      },
+      {
+        "source": "_Mask_Speed",
+        "target": "_MaskSpeed",
+        "type": "Float",
+        "linearize": false
+      },
+      {
+        "source": "_Mask_Opacity",
+        "target": "_MaskOpacity",
+        "type": "Float",
+        "linearize": false
+      },
+      {
+        "source": "_Flip_Mask",
+        "target": "_FlipMask",
+        "type": "Float",
+        "linearize": false
+      },
+      {
+        "source": "_Mask_Texture",
+        "target": "_MaskMap",
+        "type": "Texture",
+        "linearize": false
+      },
+      {
+        "source": "_Decal_Texture",
+        "target": "_MainTex",
+        "type": "Texture",
+        "linearize": false
+      },
+      {
+        "source": "_Noise_Texture",
+        "target": "_Noise1",
+        "type": "Texture",
+        "linearize": false
+      }
+    ],
+    "flags": [],
+    "source": "Assets/Res/VFX/RefsShaders/SpellsPack2/Shaders/ShaderLibrary/Effects/Decal/AreaDecalMask.hlsl",
+    "sha256": "27089138491e401586da81d3d75e64ebb4a023f58f9dce23191403f689fa8e9c"
+  },
+  {
+    "index": 2,
+    "kind": "AstralDecal",
+    "shader": "lordgame/pack06/AstralDecal",
+    "keyword": "VFX_KW_DECAL_PATTERN_ASTRAL",
+    "properties": [
+      {
+        "source": "_Color_B",
+        "target": "_ColorB",
+        "type": "Color",
+        "linearize": false
+      },
+      {
+        "source": "_Color_A",
+        "target": "_ColorA",
+        "type": "Color",
+        "linearize": false
+      },
+      {
+        "source": "_Color_Stars",
+        "target": "_ColorStars",
+        "type": "Color",
+        "linearize": false
+      },
+      {
+        "source": "_Energy_Contrast",
+        "target": "_EnergyContrast",
+        "type": "Float",
+        "linearize": false
+      },
+      {
+        "source": "_Energy_Speed",
+        "target": "_EnergySpeed",
+        "type": "Float",
+        "linearize": false
+      },
+      {
+        "source": "_Energy_Scale",
+        "target": "_EnergyScale",
+        "type": "Float",
+        "linearize": false
+      },
+      {
+        "source": "_Energy_Mix",
+        "target": "_EnergyMix",
+        "type": "Float",
+        "linearize": false
+      },
+      {
+        "source": "_Stars_Tiling",
+        "target": "_StarsTiling",
+        "type": "Vector",
+        "linearize": false
+      },
+      {
+        "source": "_Stars_Speed",
+        "target": "_StarsSpeed",
+        "type": "Float",
+        "linearize": false
+      },
+      {
+        "source": "_Stars_Mask_Scale",
+        "target": "_StarsMaskScale",
+        "type": "Float",
+        "linearize": false
+      },
+      {
+        "source": "_Stars_Mask_Tiling",
+        "target": "_StarsMaskTiling",
+        "type": "Vector",
+        "linearize": false
+      },
+      {
+        "source": "_Stars_Mask_Remap",
+        "target": "_StarsMaskRemap",
+        "type": "Vector",
+        "linearize": false
+      },
+      {
+        "source": "_Stars_Mask_Speed",
+        "target": "_StarsMaskSpeed",
+        "type": "Vector",
+        "linearize": false
+      },
+      {
+        "source": "_Alpha",
+        "target": "_Alpha",
+        "type": "Float",
+        "linearize": false
+      },
+      {
+        "source": "_Emission_Color",
+        "target": "_EmissionColor",
+        "type": "Color",
+        "linearize": false
+      },
+      {
+        "source": "_Add_R_Opacity",
+        "target": "_AddROpacity",
+        "type": "Float",
+        "linearize": false
+      },
+      {
+        "source": "_Texture",
+        "target": "_MainTex",
+        "type": "Texture",
+        "linearize": false
+      }
+    ],
+    "flags": [
+      {
+        "source": "_ADD_R_ALBEDO",
+        "target": "_StarsScreen"
+      }
+    ],
+    "source": "Assets/Res/VFX/RefsShaders/SpellsPack2/Shaders/ShaderLibrary/Effects/Decal/AstralDecal.hlsl",
+    "sha256": "cc9b554545313bb538730aa44139f1159390677d1a292ff1ed773870984893d3"
+  },
+  {
+    "index": 3,
+    "kind": "PolarDecal",
+    "shader": "lordgame/pack06/PolarDecal",
+    "keyword": "VFX_KW_DECAL_PATTERN_POLAR",
+    "properties": [
+      {
+        "source": "_Color_2",
+        "target": "_ColorB",
+        "type": "Color",
+        "linearize": false
+      },
+      {
+        "source": "_Intensity_Alpha",
+        "target": "_IntensityAlpha",
+        "type": "Color",
+        "linearize": false
+      },
+      {
+        "source": "_Noise_1_Tiling",
+        "target": "_Noise1Tiling",
+        "type": "Vector",
+        "linearize": false
+      },
+      {
+        "source": "_Noise_1_Speed",
+        "target": "_Noise1Speed",
+        "type": "Vector",
+        "linearize": false
+      },
+      {
+        "source": "_Polar_Center",
+        "target": "_PolarCenter",
+        "type": "Vector",
+        "linearize": false
+      },
+      {
+        "source": "_Noise_1_Radial_Scale",
+        "target": "_Noise1RadialScale",
+        "type": "Float",
+        "linearize": false
+      },
+      {
+        "source": "_Noise_1_Length_Scale",
+        "target": "_Noise1LengthScale",
+        "type": "Float",
+        "linearize": false
+      },
+      {
+        "source": "_Noise_2_Tiling",
+        "target": "_Noise2Tiling",
+        "type": "Vector",
+        "linearize": false
+      },
+      {
+        "source": "_Noise_2_Speed",
+        "target": "_Noise2Speed",
+        "type": "Vector",
+        "linearize": false
+      },
+      {
+        "source": "_Noise_2_Radial_Scale",
+        "target": "_Noise2RadialScale",
+        "type": "Float",
+        "linearize": false
+      },
+      {
+        "source": "_Noise_2_Length_Scale",
+        "target": "_Noise2LengthScale",
+        "type": "Float",
+        "linearize": false
+      },
+      {
+        "source": "_Noises_Remap",
+        "target": "_NoiseRemap",
+        "type": "Vector",
+        "linearize": false
+      },
+      {
+        "source": "_Ramp_Gradient_Remap",
+        "target": "_RampGradientRemap",
+        "type": "Vector",
+        "linearize": false
+      },
+      {
+        "source": "_Color_1",
+        "target": "_ColorA",
+        "type": "Color",
+        "linearize": false
+      },
+      {
+        "source": "_Range",
+        "target": "_ColorRange",
+        "type": "Float",
+        "linearize": false
+      },
+      {
+        "source": "_Color_Mixing",
+        "target": "_ColorMixing",
+        "type": "Float",
+        "linearize": false
+      },
+      {
+        "source": "_Noise_2_Texture",
+        "target": "_Noise2",
+        "type": "Texture",
+        "linearize": false
+      },
+      {
+        "source": "_Noise_1_Texture",
+        "target": "_Noise1",
+        "type": "Texture",
+        "linearize": false
+      }
+    ],
+    "flags": [],
+    "source": "Assets/Res/VFX/RefsShaders/SpellsPack2/Shaders/ShaderLibrary/Effects/Decal/PolarDecal.hlsl",
+    "sha256": "5e9a1b580bc19b838b799f659aa966e05bcd60c30ff6ed2a95a34c79425a9dae"
+  },
+  {
+    "index": 4,
+    "kind": "LiquidDecal",
+    "shader": "lordgame/pack06/LiquidDecal",
+    "keyword": "VFX_KW_DECAL_PATTERN_LIQUID",
+    "properties": [
+      {
+        "source": "_Color_2",
+        "target": "_ColorB",
+        "type": "Color",
+        "linearize": false
+      },
+      {
+        "source": "_Intensity_Alpha",
+        "target": "_IntensityAlpha",
+        "type": "Color",
+        "linearize": false
+      },
+      {
+        "source": "_Liquid_Tiling",
+        "target": "_LiquidTiling",
+        "type": "Vector",
+        "linearize": false
+      },
+      {
+        "source": "_Liquid_Speed",
+        "target": "_LiquidSpeed",
+        "type": "Vector",
+        "linearize": false
+      },
+      {
+        "source": "_Liquid_Radial_Scale",
+        "target": "_LiquidRadialScale",
+        "type": "Float",
+        "linearize": false
+      },
+      {
+        "source": "_Liquid_Length_Scale",
+        "target": "_LiquidLengthScale",
+        "type": "Float",
+        "linearize": false
+      },
+      {
+        "source": "_Foam_Tiling",
+        "target": "_FoamTiling",
+        "type": "Vector",
+        "linearize": false
+      },
+      {
+        "source": "_Foam_Speed",
+        "target": "_FoamSpeed",
+        "type": "Vector",
+        "linearize": false
+      },
+      {
+        "source": "_Foam_Radial_Scale",
+        "target": "_FoamRadialScale",
+        "type": "Float",
+        "linearize": false
+      },
+      {
+        "source": "_Foam_Length_Scale",
+        "target": "_FoamLengthScale",
+        "type": "Float",
+        "linearize": false
+      },
+      {
+        "source": "_Liquid_Remap",
+        "target": "_LiquidRemap",
+        "type": "Vector",
+        "linearize": false
+      },
+      {
+        "source": "_Ramp_Gradient_Remap",
+        "target": "_RampGradientRemap",
+        "type": "Vector",
+        "linearize": false
+      },
+      {
+        "source": "_Color_1",
+        "target": "_ColorA",
+        "type": "Color",
+        "linearize": false
+      },
+      {
+        "source": "_Range",
+        "target": "_ColorRange",
+        "type": "Float",
+        "linearize": false
+      },
+      {
+        "source": "_Foam_Color",
+        "target": "_FoamColor",
+        "type": "Color",
+        "linearize": false
+      },
+      {
+        "source": "_Alpha_Remap",
+        "target": "_AlphaRemap",
+        "type": "Vector",
+        "linearize": false
+      },
+      {
+        "source": "_Twirl_Strength",
+        "target": "_TwirlStrength",
+        "type": "Float",
+        "linearize": false
+      },
+      {
+        "source": "_Liquid_Highlights_Remap",
+        "target": "_LiquidHighlightsRemap",
+        "type": "Vector",
+        "linearize": false
+      },
+      {
+        "source": "_Foam_Texture",
+        "target": "_FoamMap",
+        "type": "Texture",
+        "linearize": false
+      },
+      {
+        "source": "_Liquid_Texture",
+        "target": "_LiquidMap",
+        "type": "Texture",
+        "linearize": false
+      }
+    ],
+    "flags": [],
+    "source": "Assets/Res/VFX/RefsShaders/SpellsPack2/Shaders/ShaderLibrary/Effects/Decal/LiquidDecal.hlsl",
+    "sha256": "9340107c0bc48488eee718cafac0564d9c98cadeeb8ce70b17b33c66499fc2c9"
+  },
+  {
+    "index": 5,
+    "kind": "PoisonDecal",
+    "shader": "lordgame/pack06/PoisonDecal",
+    "keyword": "VFX_KW_DECAL_PATTERN_POISON",
+    "properties": [
+      {
+        "source": "_Color_2",
+        "target": "_ColorB",
+        "type": "Color",
+        "linearize": true
+      },
+      {
+        "source": "_Intensity_Alpha",
+        "target": "_IntensityAlpha",
+        "type": "Color",
+        "linearize": false
+      },
+      {
+        "source": "_Liquid_Tiling",
+        "target": "_LiquidTiling",
+        "type": "Vector",
+        "linearize": false
+      },
+      {
+        "source": "_Liquid_Speed",
+        "target": "_LiquidSpeed",
+        "type": "Vector",
+        "linearize": false
+      },
+      {
+        "source": "_Foam_Tiling",
+        "target": "_FoamTiling",
+        "type": "Vector",
+        "linearize": false
+      },
+      {
+        "source": "_Foam_Speed",
+        "target": "_FoamSpeed",
+        "type": "Vector",
+        "linearize": false
+      },
+      {
+        "source": "_Liquid_Remap",
+        "target": "_LiquidRemap",
+        "type": "Vector",
+        "linearize": false
+      },
+      {
+        "source": "_Ramp_Gradient_Remap",
+        "target": "_RampGradientRemap",
+        "type": "Vector",
+        "linearize": false
+      },
+      {
+        "source": "_Color_1",
+        "target": "_ColorA",
+        "type": "Color",
+        "linearize": true
+      },
+      {
+        "source": "_Range",
+        "target": "_ColorRange",
+        "type": "Float",
+        "linearize": false
+      },
+      {
+        "source": "_Foam_Color",
+        "target": "_FoamColor",
+        "type": "Color",
+        "linearize": false
+      },
+      {
+        "source": "_Alpha_Remap",
+        "target": "_AlphaRemap",
+        "type": "Vector",
+        "linearize": false
+      },
+      {
+        "source": "_Liquid_Highlights_Remap",
+        "target": "_LiquidHighlightsRemap",
+        "type": "Vector",
+        "linearize": false
+      },
+      {
+        "source": "_Distortion_Strength",
+        "target": "_DistortionStrength",
+        "type": "Float",
+        "linearize": false
+      },
+      {
+        "source": "_Bubbles_Albedo_Intensity",
+        "target": "_BubblesAlbedoIntensity",
+        "type": "Float",
+        "linearize": false
+      },
+      {
+        "source": "_Bubbles_Speed",
+        "target": "_BubblesSpeed",
+        "type": "Float",
+        "linearize": false
+      },
+      {
+        "source": "_Bubbles_Density",
+        "target": "_BubblesDensity",
+        "type": "Float",
+        "linearize": false
+      },
+      {
+        "source": "_Bubbles_Mask_Scale",
+        "target": "_BubblesMaskScale",
+        "type": "Float",
+        "linearize": false
+      },
+      {
+        "source": "_Bubbles_Mask_Speed",
+        "target": "_BubblesMaskSpeed",
+        "type": "Float",
+        "linearize": false
+      },
+      {
+        "source": "_Bubbles_Mask_Remap",
+        "target": "_BubblesMaskRemap",
+        "type": "Vector",
+        "linearize": false
+      },
+      {
+        "source": "_Foam_Texture",
+        "target": "_FoamMap",
+        "type": "Texture",
+        "linearize": false
+      },
+      {
+        "source": "_Liquid_Texture",
+        "target": "_LiquidMap",
+        "type": "Texture",
+        "linearize": false
+      },
+      {
+        "source": "_Distortion_Texture",
+        "target": "_DistortionMap",
+        "type": "Texture",
+        "linearize": false
+      }
+    ],
+    "flags": [],
+    "source": "Assets/Res/VFX/RefsShaders/SpellsPack2/Shaders/ShaderLibrary/Effects/Decal/PoisonDecal.hlsl",
+    "sha256": "1c40e2888f2a04a0d80da0c39ef5326289a103a50fa128c72be7619de6bf583b"
+  },
+  {
+    "index": 6,
+    "kind": "SwirlDecal",
+    "shader": "lordgame/pack06/SwirlDecal",
+    "keyword": "VFX_KW_DECAL_PATTERN_SWIRL",
+    "properties": [
+      {
+        "source": "_Color_B",
+        "target": "_ColorB",
+        "type": "Color",
+        "linearize": false
+      },
+      {
+        "source": "_Color_A",
+        "target": "_ColorA",
+        "type": "Color",
+        "linearize": false
+      },
+      {
+        "source": "_Color_Range",
+        "target": "_ColorRange",
+        "type": "Float",
+        "linearize": false
+      },
+      {
+        "source": "_Noise_1_Scale",
+        "target": "_Noise1Scale",
+        "type": "Float",
+        "linearize": false
+      },
+      {
+        "source": "_Twirl_Strength",
+        "target": "_TwirlStrength",
+        "type": "Float",
+        "linearize": false
+      },
+      {
+        "source": "_Rotation_Speed",
+        "target": "_RotationSpeed",
+        "type": "Float",
+        "linearize": false
+      },
+      {
+        "source": "_Noise_2_Scale",
+        "target": "_Noise2Scale",
+        "type": "Float",
+        "linearize": false
+      },
+      {
+        "source": "_Noise_2_Remap",
+        "target": "_Noise2Remap",
+        "type": "Vector",
+        "linearize": false
+      },
+      {
+        "source": "_Noise_1_Remap",
+        "target": "_Noise1Remap",
+        "type": "Vector",
+        "linearize": false
+      },
+      {
+        "source": "_Details_Contrast",
+        "target": "_DetailsContrast",
+        "type": "Float",
+        "linearize": false
+      },
+      {
+        "source": "_Details_Speed",
+        "target": "_DetailsSpeed",
+        "type": "Float",
+        "linearize": false
+      },
+      {
+        "source": "_Details_Scale",
+        "target": "_DetailsScale",
+        "type": "Float",
+        "linearize": false
+      },
+      {
+        "source": "_Details_Mix",
+        "target": "_DetailsMix",
+        "type": "Float",
+        "linearize": false
+      },
+      {
+        "source": "_Details_Range_Mix",
+        "target": "_DetailsRangeMix",
+        "type": "Float",
+        "linearize": false
+      },
+      {
+        "source": "_Blend_Opacity",
+        "target": "_BlendOpacity",
+        "type": "Float",
+        "linearize": false
+      },
+      {
+        "source": "_Depth_Remap",
+        "target": "_DepthRemap",
+        "type": "Vector",
+        "linearize": false
+      },
+      {
+        "source": "_Smoothness",
+        "target": "_Smoothness",
+        "type": "Float",
+        "linearize": false
+      },
+      {
+        "source": "_Normal_Strength",
+        "target": "_NormalStrength",
+        "type": "Float",
+        "linearize": false
+      },
+      {
+        "source": "_Alpha_Remap",
+        "target": "_AlphaRemap",
+        "type": "Vector",
+        "linearize": false
+      },
+      {
+        "source": "_Alpha_Normal_Remap",
+        "target": "_AlphaNormalRemap",
+        "type": "Vector",
+        "linearize": false
+      },
+      {
+        "source": "_Dither_Color",
+        "target": "_DitherColor",
+        "type": "Color",
+        "linearize": false
+      },
+      {
+        "source": "_Dither_Tiling",
+        "target": "_DitherTiling",
+        "type": "Vector",
+        "linearize": false
+      },
+      {
+        "source": "_Dither_Remap",
+        "target": "_DitherRemap",
+        "type": "Vector",
+        "linearize": false
+      },
+      {
+        "source": "_Dither_Speed",
+        "target": "_DitherSpeed",
+        "type": "Float",
+        "linearize": false
+      },
+      {
+        "source": "_Dither_Mask_Scale",
+        "target": "_DitherMaskScale",
+        "type": "Float",
+        "linearize": false
+      },
+      {
+        "source": "_Dither_Mask_Tiling",
+        "target": "_DitherMaskTiling",
+        "type": "Vector",
+        "linearize": false
+      },
+      {
+        "source": "_Dither_Mask_Remap",
+        "target": "_DitherMaskRemap",
+        "type": "Vector",
+        "linearize": false
+      },
+      {
+        "source": "_Dither_Mask_Speed",
+        "target": "_DitherMaskSpeed",
+        "type": "Vector",
+        "linearize": false
+      },
+      {
+        "source": "_Alpha",
+        "target": "_Alpha",
+        "type": "Float",
+        "linearize": false
+      }
+    ],
+    "flags": [
+      {
+        "source": "_DITHER",
+        "target": "_UseStars"
+      }
+    ],
+    "source": "Assets/Res/VFX/RefsShaders/SpellsPack2/Shaders/ShaderLibrary/Effects/Decal/SwirlDecal.hlsl",
+    "sha256": "d83a2b0ad38cf95f429f47331883a757ec7cec4a4bf87086cc4592debe9a34e5"
+  },
+  {
+    "index": 7,
+    "kind": "EarthquakeDecal",
+    "shader": "lordgame/pack06/EarthquakeDecal",
+    "keyword": "VFX_KW_DECAL_PATTERN_EARTHQUAKE",
+    "properties": [
+      {
+        "source": "_MAOS_Alpha",
+        "target": "_MAOSAlpha",
+        "type": "Float",
+        "linearize": false
+      },
+      {
+        "source": "_Normal_Strength",
+        "target": "_NormalStrength",
+        "type": "Float",
+        "linearize": false
+      },
+      {
+        "source": "_Normal_Alpha",
+        "target": "_NormalAlpha",
+        "type": "Float",
+        "linearize": false
+      },
+      {
+        "source": "_Waves_Intensity",
+        "target": "_WavesIntensity",
+        "type": "Float",
+        "linearize": false
+      },
+      {
+        "source": "_Waves_Scale",
+        "target": "_WavesScale",
+        "type": "Float",
+        "linearize": false
+      },
+      {
+        "source": "_Waves_Speed",
+        "target": "_WavesSpeed",
+        "type": "Vector",
+        "linearize": false
+      },
+      {
+        "source": "_Waves_Tiling",
+        "target": "_WavesTiling",
+        "type": "Vector",
+        "linearize": false
+      },
+      {
+        "source": "_Wave_LOD",
+        "target": "_WaveLOD",
+        "type": "Float",
+        "linearize": false
+      },
+      {
+        "source": "_Smoothness",
+        "target": "_Smoothness",
+        "type": "Float",
+        "linearize": false
+      },
+      {
+        "source": "_Metallic",
+        "target": "_Metallic",
+        "type": "Float",
+        "linearize": false
+      },
+      {
+        "source": "_Emission_Color",
+        "target": "_EmissionColor",
+        "type": "Color",
+        "linearize": false
+      },
+      {
+        "source": "_Alpha",
+        "target": "_Alpha",
+        "type": "Float",
+        "linearize": false
+      },
+      {
+        "source": "_Albedo_Texture",
+        "target": "_MainTex",
+        "type": "Texture",
+        "linearize": false
+      },
+      {
+        "source": "_MaskMap_Texture",
+        "target": "_MaskMap",
+        "type": "Texture",
+        "linearize": false
+      },
+      {
+        "source": "_Normal_Texture",
+        "target": "_NormalMap",
+        "type": "Texture",
+        "linearize": false
+      }
+    ],
+    "flags": [],
+    "source": "Assets/Res/VFX/RefsShaders/SpellsPack2/Shaders/ShaderLibrary/Effects/Decal/EarthquakeDecal.hlsl",
+    "sha256": "621026e889ad221f5075289d61ef55a2c1e0e2d085e1f787b3e2d3d52c169f40"
+  },
+  {
+    "index": 8,
+    "kind": "PBRTexture_DecalConjuration",
+    "shader": "lordgame/pack06/PBRTextureDecalConjuration",
+    "keyword": "VFX_KW_DECAL_PATTERN_PBR_CONJURATION",
+    "properties": [
+      {
+        "source": "_Conjuration",
+        "target": "_Conjuration",
+        "type": "Float",
+        "linearize": false
+      },
+      {
+        "source": "_Color",
+        "target": "_Tint",
+        "type": "Color",
+        "linearize": false
+      },
+      {
+        "source": "_Normal_Strength",
+        "target": "_NormalStrength",
+        "type": "Float",
+        "linearize": false
+      },
+      {
+        "source": "_Intensity_Alpha",
+        "target": "_IntensityAlpha",
+        "type": "Color",
+        "linearize": false
+      },
+      {
+        "source": "_Outline_Color",
+        "target": "_OutlineColor",
+        "type": "Color",
+        "linearize": false
+      },
+      {
+        "source": "_Metallic",
+        "target": "_Metallic",
+        "type": "Float",
+        "linearize": false
+      },
+      {
+        "source": "_Smothness",
+        "target": "_Smoothness",
+        "type": "Float",
+        "linearize": false
+      },
+      {
+        "source": "_Outline_Width",
+        "target": "_OutlineWidth",
+        "type": "Float",
+        "linearize": false
+      },
+      {
+        "source": "_Outline_Blend",
+        "target": "_OutlineBlend",
+        "type": "Float",
+        "linearize": false
+      },
+      {
+        "source": "_Outline_Noise_Contrast",
+        "target": "_OutlineNoiseContrast",
+        "type": "Float",
+        "linearize": false
+      },
+      {
+        "source": "_Outline_Noise_Speed",
+        "target": "_OutlineNoiseSpeed",
+        "type": "Float",
+        "linearize": false
+      },
+      {
+        "source": "_Outline_Noise_Scale",
+        "target": "_OutlineNoiseScale",
+        "type": "Float",
+        "linearize": false
+      },
+      {
+        "source": "_Outline_Noise_Mix",
+        "target": "_OutlineNoiseMix",
+        "type": "Float",
+        "linearize": false
+      },
+      {
+        "source": "_Albedo_Texture",
+        "target": "_MainTex",
+        "type": "Texture",
+        "linearize": false
+      },
+      {
+        "source": "_Mask_Texture",
+        "target": "_MaskMap",
+        "type": "Texture",
+        "linearize": false
+      },
+      {
+        "source": "_Normal_Texture",
+        "target": "_NormalMap",
+        "type": "Texture",
+        "linearize": false
+      }
+    ],
+    "flags": [
+      {
+        "source": "_REPLACE_ALBEDO_COLOR",
+        "target": "_ReplaceAlbedoColor"
+      }
+    ],
+    "source": "Assets/Res/VFX/RefsShaders/SpellsPack2/Shaders/ShaderLibrary/Effects/Decal/PBRTexture_DecalConjuration.hlsl",
+    "sha256": "228b40ded2ae33c2e137bc075dc112fa2174689d01134c7b660b209c25fb421c"
+  }
+]

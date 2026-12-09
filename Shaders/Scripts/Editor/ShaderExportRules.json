@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "rules": [
+    {
+      "shader": "Assets/Res/VFX/RefsShaders/VFX/Uber.shader",
+      "directive": "multi_compile_local_fragment",
+      "keywords": "_ VFX_KW_ALPHA_OVERRIDE"
+    }
+  ]
+}

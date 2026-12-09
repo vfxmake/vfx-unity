@@ -1,0 +1,12 @@
+TEXTURE2D(_DistortionMap); SAMPLER(sampler_DistortionMap);
+float4 _DistortionMap_TexelSize;
+TEXTURE2D(_FoamMap); SAMPLER(sampler_FoamMap);
+float4 _FoamMap_TexelSize;
+TEXTURE2D(_LiquidMap); SAMPLER(sampler_LiquidMap);
+float4 _LiquidMap_TexelSize;
+float4 _MainTex_TexelSize;
+TEXTURE2D(_MaskMap); SAMPLER(sampler_MaskMap);
+float4 _MaskMap_TexelSize;
+float4 _Noise1_TexelSize;
+float4 _Noise2_TexelSize;
+float4 _NormalMap_TexelSize;
