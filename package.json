@@ -9,6 +9,7 @@
     "url": "https://github.com/vfxmake"
   },
   "dependencies": {
+    "com.unity.modules.animation": "1.0.0",
     "com.unity.modules.audio": "1.0.0",
     "com.unity.modules.particlesystem": "1.0.0",
     "com.unity.modules.physics": "1.0.0",
